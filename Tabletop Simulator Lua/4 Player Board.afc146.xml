@@ -1,0 +1,30 @@
+<Defaults>
+    <ToggleButton class="toggle" textAlignment="MiddleCenter" colors="White|Teal|Green|Red" color="White" onValueChanged="selectExpansion()"/>
+    <Button class="playerCount" textAlignment="MiddleCenter" colors="White|Teal|Green|Red" color="White" onClick="startSetup()"/>
+    <Text class="text" resizeTextForBestFit="true" />
+</Defaults>
+
+<Panel id="settingsPanel" width="1660" height="1660" rotation="0 0 180" position="0 0 -70" outline="Blue" active="true" color="Black" padding="5 5 5 5">
+    <VerticalLayout spacing="10" padding="40 40 40 40" id="expansions">
+        <Text class="text" color="White">First choose expansions then select number of players</Text>
+        <HorizontalLayout spacing="40" padding="40 40 40 40">
+            <VerticalLayout spacing="10" padding="40 40 40 40" id="expansions">
+                <Text class="text"  color="White">Expansions with races/powers</Text>
+                <ToggleButton class="toggle" id="allExpansions"><Text class="text">All/None</Text></ToggleButton>
+                <ToggleButton class="toggle" id="spidersWeb"><Text class="text" >Spider's Web</Text></ToggleButton>
+                <ToggleButton class="toggle" id="cursed"><Text class="text" >Cursed</Text></ToggleButton>
+                <ToggleButton class="toggle" id="grandDames"><Text class="text" >Grand Dames</Text></ToggleButton>
+                <ToggleButton class="toggle" id="royalBonus"><Text class="text" >Royal Bonus</Text></ToggleButton>
+                <ToggleButton class="toggle" id="beNotAffraid"><Text class="text" >Be Not Affraid</Text></ToggleButton>
+            </VerticalLayout>
+            <VerticalLayout spacing="10" padding="40 40 40 40" id="numPlayers">
+                <Text class="text"  color="White">Number of Players</Text>
+                <Button class="playerCount" id="2players"><Text class="text">2</Text></Button>
+                <Button class="playerCount" id="3players"><Text class="text">3</Text></Button>
+                <Button class="playerCount" id="4players"><Text class="text">4</Text></Button>
+                <Button class="playerCount" id="5players"><Text class="text">5</Text></Button>
+                <Button class="playerCount" id="6players"><Text class="text">6</Text></Button>
+            </VerticalLayout>
+        </HorizontalLayout>
+    </VerticalLayout>
+</Panel>
